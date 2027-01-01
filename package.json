@@ -1,0 +1,28 @@
+{
+  "name": "cookiefy",
+  "version": "1.0.0",
+  "description": "Cookiefy - Artisanal Cookies & Pre-Order Bakery E-Commerce",
+  "scripts": {
+    "setup:env": "node -e \"const fs=require('fs');const s='applications/.env.example',d='applications/.env';if(!fs.existsSync(d)&&fs.existsSync(s)){fs.copyFileSync(s,d);console.log('Created',d)}else{console.log('Skipped',d)}\"",
+    "install:all": "npm --prefix applications install",
+    "dev": "npm --prefix applications run dev",
+    "build": "npm --prefix applications run build",
+    "start": "npm --prefix applications run start",
+    "lint": "npm --prefix applications run lint",
+    "db:push": "npm --prefix applications run db:push",
+    "db:seed": "npm --prefix applications run db:seed",
+    "db:studio": "npm --prefix applications run db:studio",
+    "test:checkout": "npm --prefix applications run test:checkout"
+  },
+  "keywords": [
+    "nextjs",
+    "prisma",
+    "postgres",
+    "tailwind",
+    "typescript",
+    "cookies",
+    "pre-order",
+    "ecommerce"
+  ],
+  "license": "ISC"
+}
