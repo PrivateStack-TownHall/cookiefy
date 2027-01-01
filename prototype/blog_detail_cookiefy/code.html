@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#805533",
+                        "on-surface-variant": "#51443c",
+                        "on-secondary-container": "#6d6354",
+                        "secondary": "#675d4e",
+                        "outline": "#83746b",
+                        "inverse-primary": "#f4bb92",
+                        "secondary-fixed-dim": "#d2c4b2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#846300",
+                        "inverse-surface": "#472917",
+                        "on-background": "#2e1505",
+                        "background": "#fff8f6",
+                        "surface-container-low": "#fff1eb",
+                        "tertiary-fixed": "#ffdf9b",
+                        "surface-container": "#ffeae0",
+                        "surface-container-highest": "#ffdbc9",
+                        "surface-dim": "#ffd0b8",
+                        "on-primary-fixed": "#301400",
+                        "tertiary": "#664c00",
+                        "on-tertiary-container": "#ffe5b2",
+                        "on-surface": "#2e1505",
+                        "surface-bright": "#fff8f6",
+                        "surface-variant": "#ffdbc9",
+                        "secondary-container": "#efe0cd",
+                        "on-primary-container": "#ffe3d1",
+                        "on-tertiary-fixed": "#251a00",
+                        "surface-container-high": "#ffe3d4",
+                        "primary-container": "#8b5e3c",
+                        "on-secondary-fixed-variant": "#4f4538",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "primary": "#6f4627",
+                        "inverse-on-surface": "#ffede5",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#efe0cd",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#edc157",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#653d1e",
+                        "on-tertiary-fixed-variant": "#5b4300",
+                        "primary-fixed": "#ffdcc5",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#f4bb92",
+                        "outline-variant": "#d5c3b8",
+                        "surface": "#fff8f6",
+                        "on-secondary-fixed": "#221a0f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #fff8f6;
+        }
+        h1, h2, h3, .font-headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .editorial-content p {
+            margin-bottom: 2rem;
+            line-height: 1.8;
+            color: #51443c;
+        }
+        .editorial-content h2 {
+            margin-top: 3.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            font-size: 2rem;
+            color: #2e1505;
+        }
+    </style>
+</head>
+<body class="text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="w-full top-0 z-50 bg-gradient-to-b from-[#fff1eb] to-transparent sticky backdrop-blur-sm">
+<nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-[#6f4627] tracking-tighter">Cookiefy</div>
+<div class="hidden md:flex gap-8 items-center font-['Plus_Jakarta_Sans'] font-medium text-sm tracking-tight text-[#8b5e3c]">
+<a class="hover:text-[#ffd166] transition-colors duration-300" href="#">Cookies</a>
+<a class="hover:text-[#ffd166] transition-colors duration-300" href="#">Freshly Baked</a>
+<a class="text-[#6f4627] font-bold border-b-2 border-[#8b5e3c] hover:text-[#ffd166] transition-colors duration-300" href="#">Blog</a>
+<a class="hover:text-[#ffd166] transition-colors duration-300" href="#">About Us</a>
+<a class="hover:text-[#ffd166] transition-colors duration-300" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="scale-105 transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] text-[#8b5e3c]">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-6 lg:px-8 pt-8">
+<!-- Hero Section -->
+<div class="relative w-full mb-16">
+<div class="rounded-xl overflow-hidden aspect-[21/9] w-full group">
+<img class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="close-up of warm artisanal chocolate chip cookies showing texture, melting chocolate, and golden crumbs under warm bakery lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHlwdtd_IEf2lZMqlBZHkezjp4VSu0-Unn4bvo254jFTejpdBIr0Ek9mfi6ou-VovQ0U0-P1cqUULLIItai_kFFl5IvXa-GJBm3IDekEYr08e-z8-DIueNoQV91san8x9JzhaquozhCkmkexvOBWlC04mn7X6qVF-oGZNM_VSANbSDcDIGlZUHOlThRExoWfF5KfT2YMnewUgKgP1T4L4gtuCcvBQ9dZLUScb_nA-iPlHQDEv3KBJa4YzibcQRy_aNp51qSy5RGA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#2e1505]/60 to-transparent"></div>
+<div class="absolute bottom-12 left-12 right-12 text-on-primary">
+<span class="inline-block px-4 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-sm font-semibold mb-6">Baking Science</span>
+<h1 class="text-4xl md:text-6xl font-extrabold tracking-tighter leading-tight max-w-4xl mb-6">The Science of the Perfect Crumb</h1>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-white/20">
+<img class="w-full h-full object-cover" data-alt="portrait of a professional pastry chef wearing a white uniform in a bright modern kitchen environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPb_D-JFqbqkc6C5OK3OD_lFIGg8TMC6Ks-1u_60YwKrAaPJhgAt0DjOGqMEE0_cd_7OFPw7cwbqKJFUehm7v1tRMfYq-qrOPK-2xy6wu5uNl_bRBkUTwmpda_OvRw5mRvkQR_e-hKHH1u_TPIIXgqoGXImLVc8xD7bnkK88wlZhN8T_NtkfpsGmgksDzA9rZPZ0rqOoh0W-iShh6oeIt32sEMj-MTlHBJSnjV9McC6vhjwm80fJQborKRgE0EwKsafXR1PJdDLQ"/>
+</div>
+<div>
+<p class="font-bold text-lg">Chef Amara Rossi</p>
+<p class="text-white/80 text-sm">Head Confectioner • Oct 24, 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Article Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Content -->
+<article class="lg:col-span-8 editorial-content text-lg">
+<p class="text-xl font-medium text-primary italic mb-10 leading-relaxed border-l-4 border-primary-container pl-6">
+                    What makes a cookie truly unforgettable? It’s not just the ingredients, but the complex chemical reactions occurring inside the oven’s heat. Today, we dive into the molecular world of the "Perfect Crumb."
+                </p>
+<p>
+                    Every master baker knows that the journey to the perfect cookie begins long before the oven is preheated. It starts with the temperature of your butter. When we cream butter and sugar, we aren't just mixing; we are conducting mechanical aeration—trapping tiny air bubbles that will later expand under heat to provide that light, airy texture we crave.
+                </p>
+<div class="my-12 relative">
+<div class="bg-surface-container-highest rounded-lg p-1">
+<img class="w-full h-[400px] object-cover rounded-lg" data-alt="overhead view of high quality flour, eggs, and butter arranged aesthetically on a rustic wooden surface with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQGsJX4pcWA_iKwrRb3hu4ohSeZbIpwre397p7GJfQK5Meq_9Wop4xSqtTiqSGNPigOArwjwkut01qQnJTTL-j_evAqApg7QYyvek2-hGQZ9QAyU_si-RAP3zt91RsloaIuLMFhErceD8_97zQvbhS6PvIQB7WWUaqNnWuBC1Z0cl4fIXulralU3NV4hag-J2Bxn0y55YWe6hSOQ_BVFL9U5FBrAYIjqq47nOPgisqiMe5bO9Ih08bFkptm9goZI1DUiLfr-9ksQ"/>
+</div>
+<p class="mt-4 text-sm text-center text-on-surface-variant font-medium">Fig 1.1: Quality of ingredients dictates the density of the final bake.</p>
+</div>
+<h2>The Maillard Reaction</h2>
+<p>
+                    As the temperature rises above 310°F, the Maillard reaction takes over. This isn't just browning; it’s a chemical dance between amino acids and reducing sugars. This process creates hundreds of flavor compounds that give toasted cookies their characteristic nutty, complex aroma. If your oven temperature is too low, you miss this window, resulting in a pale, flavorless disc.
+                </p>
+<!-- Pull Quote -->
+<blockquote class="my-16 px-10 py-12 bg-surface-container-low rounded-xl relative overflow-hidden">
+<span class="material-symbols-outlined absolute -top-4 -left-2 text-9xl text-primary/5 select-none" data-icon="format_quote">format_quote</span>
+<p class="text-3xl font-headline font-bold text-primary leading-tight relative z-10">
+                        "The secret is not in the recipe, but in the patience of the process. Every degree matters."
+                    </p>
+<cite class="block mt-6 text-on-surface-variant font-medium not-italic">— The Cookiefy Philosophy</cite>
+</blockquote>
+<h2>Hydration and Gluten Development</h2>
+<p>
+                    Flour is more than just a dry filler. The protein content in your flour determines the "chew." When water hits flour, gluten starts to form. For a soft-crumbed cookie, we want to minimize this development. Using chilled dough isn't just about flavor—it's about controlling the fat melt and ensuring the sugar absorbs just enough moisture to stay chewy without becoming tough.
+                </p>
+<div class="grid grid-cols-2 gap-6 my-12">
+<img class="w-full h-64 object-cover rounded-lg shadow-sm" data-alt="macro photograph of cookie dough being scooped, showing raw texture and embedded chocolate chunks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyEpgVwaRAVYxf9wGyoco1JWoMYqf9HMRBrnliSUy5-cDFFofoPQ-3BiK0G_iid5N_kCLH8b6Uq7fRH6AWqXCaQbV2FwqZXeDKEtkVdrmjTk1ns9IJzi6_evNTXgdxdbkqss3nq_9gcuC7B7IH_W95p2dnRxq5-CLk19Zl3uiyV4Ax9skDfVzo65mQB-cGCKKOOYmTDrlMBJYaeIp6bPDuE98zAqIWhV1W5dRA7y4v3yLVJwAG9Y3ci8xCrKzP0g0bzlst1AYs1A"/>
+<img class="w-full h-64 object-cover rounded-lg shadow-sm" data-alt="baked cookies cooling on a wire rack with steam rising slightly and chocolate still soft and glistening" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLkPc8whH9qfLaWNYLXBaapDYdTGKyP8QtpYriut8g_5a7FEPZjZGqjc-0Qo1ljkX0NUz0puPeQd5GPgjn3-64LCMYZLxnC8CZetrIuij-F_hseq1PPSodihX8omv-QwI3nHxcrBPUsAfeolWxcA8b84fSu_lbxgsN9M7UozzAA5_uf4CYNCMFv1am7CKZYloGFVQ2LLN6xP1D769QYHTYTL151g3azbCWyt3_s3FXs05nRl0vxICfCI8FOMCXLIBBVSHZ2EBqSg"/>
+</div>
+<p>
+                    Finally, let's talk about the carryover cook. A cookie is technically done before it looks "finished." The internal temperature continues to bake the center for several minutes after removal from the oven. Pulling them out at that precise "barely set" moment is what separates the artisans from the amateurs.
+                </p>
+</article>
+<!-- Sidebar / Details -->
+<aside class="lg:col-span-4 sticky top-32 space-y-8">
+<div class="bg-surface-container-highest p-8 rounded-xl shadow-sm">
+<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="local_fire_department">local_fire_department</span>
+                        Baking Quick Specs
+                    </h3>
+<ul class="space-y-4">
+<li class="flex justify-between items-center border-b border-outline-variant pb-3">
+<span class="text-on-surface-variant">Ideal Temp</span>
+<span class="font-bold text-primary">350°F (175°C)</span>
+</li>
+<li class="flex justify-between items-center border-b border-outline-variant pb-3">
+<span class="text-on-surface-variant">Fat State</span>
+<span class="font-bold text-primary">Cool Room Temp</span>
+</li>
+<li class="flex justify-between items-center border-b border-outline-variant pb-3">
+<span class="text-on-surface-variant">Flour Type</span>
+<span class="font-bold text-primary">Unbleached AP</span>
+</li>
+<li class="flex justify-between items-center">
+<span class="text-on-surface-variant">Rest Time</span>
+<span class="font-bold text-primary">24 Hours</span>
+</li>
+</ul>
+</div>
+<div class="bg-surface-container p-8 rounded-xl">
+<h3 class="text-lg font-bold mb-4">Newsletter</h3>
+<p class="text-sm text-on-surface-variant mb-6">Get baking secrets delivered to your inbox every Friday morning.</p>
+<div class="space-y-3">
+<input class="w-full px-4 py-3 bg-white/50 border-none rounded-full text-sm focus:ring-2 focus:ring-primary placeholder:text-on-surface-variant/50" placeholder="Your email address" type="email"/>
+<button class="w-full bg-primary text-on-primary py-3 rounded-full font-bold hover:scale-[1.02] transition-transform">Join the Kitchen</button>
+</div>
+</div>
+</aside>
+</div>
+<!-- Related Posts Section -->
+<section class="mt-32 pb-20">
+<div class="flex items-end justify-between mb-12">
+<div>
+<h2 class="text-3xl font-bold tracking-tight">Keep Reading</h2>
+<p class="text-on-surface-variant">Expand your baking horizons with our latest insights.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                    View All Posts <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Related 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/3] rounded-xl overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="latte art in a ceramic cup next to freshly baked biscotti on a café table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy1fNhC4q0Zar8LwWvklpEg9Hrh7SCNuZ62UzXshmrkXGb3xRqznSxiyN9g-FS_H5Zhl1HCYJMKRogy_sRCwzmwx9O1kkIl2KBWjcPsE2pi7WiYj907fiqPBUr6JUnoqSGLdMVDh68kRtL1841gvjltQt_YnCMjQyECQn6PvaB5CO-guC4TzKUq3WOFHfGaGhdvQA12dczFZIh-OgiYC2SfyIXAihzWCS1NlBWwn5N1Fg3cmzGjQtOm8AukWyQp1hqkm7zOUk0Dw"/>
+</div>
+<span class="text-xs font-bold text-tertiary-container tracking-widest">PAIRING GUIDE</span>
+<h4 class="text-xl font-bold mt-2 group-hover:text-primary transition-colors">The Art of the Morning Coffee &amp; Cookie Pairing</h4>
+</div>
+<!-- Related 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/3] rounded-xl overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="glass bowls filled with organic cane sugar, brown sugar, and honey on a white surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf1NICS6w1I18uStONn2PJlGi-clEcKJQZMygDj9ATHAXzQt4gi2YQcGCXSTiYiQAeUCUaYsCdQ5eHt69XEhELFPxGaXaw-BP0-55I8olZ-VPlbP7EQ-aO4086f2tGlGW5ZEgvtMj5H6_ytS00C6X094Rg39UWsc3PwnWNpK0Hu2xAAoymhkrjTY4bq0_akL7KLQhf0paw0dV_snt1Qu7pdWPWJ2c0WgtvsZqm7_ytw0sYTV4BFvzIbVn41XzclfFpcdlZ8whB-w"/>
+</div>
+<span class="text-xs font-bold text-tertiary-container tracking-widest">INGREDIENTS</span>
+<h4 class="text-xl font-bold mt-2 group-hover:text-primary transition-colors">Why Sugar Matters More Than Just Sweetness</h4>
+</div>
+<!-- Related 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/3] rounded-xl overflow-hidden mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="artisanal bakery kitchen with dough mixers and cooling racks in the background, warm atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8ooE8WMaikLLKVGjVkI7ApWhPg7DWbj1PAAj29LaFdRuD4n_13Fu8oEtbhT6q4E-Yol7kD4G3L1QoBWdEDSwORfgjLGT_qNzmn5sPFtreFm2lBRvXroEhP6hAAbfprm58p-zIh9OpF1GomMEINBqBgJP54Pi0jaj1g4_9QsY9ITRA2Yt0PaXKAIH6YcEwTKPvlmmlyUOh0WJhrbNTN_544rydMJVrQteytIEXJaoy3BeotRU_X2cAOcNSFtrLjc5h9gU0IikEOg"/>
+</div>
+<span class="text-xs font-bold text-tertiary-container tracking-widest">BEHIND THE SCENES</span>
+<h4 class="text-xl font-bold mt-2 group-hover:text-primary transition-colors">Inside Our Artisanal Dough Aging Process</h4>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fff1eb] dark:bg-[#3d1f0a] rounded-t-[3rem] w-full mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 max-w-7xl mx-auto w-full">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<div class="text-xl font-bold text-[#6f4627] dark:text-[#ffdbc9] mb-4">Cookiefy</div>
+<p class="font-['Be_Vietnam_Pro'] text-sm text-[#8b5e3c] opacity-80">© 2024 Cookiefy Artisanal Bakery. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-['Be_Vietnam_Pro'] text-sm">
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Privacy Policy</a>
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Terms of Service</a>
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Shipping Info</a>
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Returns</a>
+</div>
+</div>
+</footer>
+</body></html>
