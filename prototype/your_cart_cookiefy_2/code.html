@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Cart | Cookiefy Artisanal Bakery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#805533",
+                    "on-surface-variant": "#51443c",
+                    "on-secondary-container": "#6d6354",
+                    "secondary": "#675d4e",
+                    "outline": "#83746b",
+                    "inverse-primary": "#f4bb92",
+                    "secondary-fixed-dim": "#d2c4b2",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#846300",
+                    "inverse-surface": "#472917",
+                    "on-background": "#2e1505",
+                    "background": "#fff8f6",
+                    "surface-container-low": "#fff1eb",
+                    "tertiary-fixed": "#ffdf9b",
+                    "surface-container": "#ffeae0",
+                    "surface-container-highest": "#ffdbc9",
+                    "surface-dim": "#ffd0b8",
+                    "on-primary-fixed": "#301400",
+                    "tertiary": "#664c00",
+                    "on-tertiary-container": "#ffe5b2",
+                    "on-surface": "#2e1505",
+                    "surface-bright": "#fff8f6",
+                    "surface-variant": "#ffdbc9",
+                    "secondary-container": "#efe0cd",
+                    "on-primary-container": "#ffe3d1",
+                    "on-tertiary-fixed": "#251a00",
+                    "surface-container-high": "#ffe3d4",
+                    "primary-container": "#8b5e3c",
+                    "on-secondary-fixed-variant": "#4f4538",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "primary": "#6f4627",
+                    "inverse-on-surface": "#ffede5",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#efe0cd",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#edc157",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#653d1e",
+                    "on-tertiary-fixed-variant": "#5b4300",
+                    "primary-fixed": "#ffdcc5",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#f4bb92",
+                    "outline-variant": "#d5c3b8",
+                    "surface": "#fff8f6",
+                    "on-secondary-fixed": "#221a0f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-panel {
+            background: rgba(255, 219, 201, 0.6);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopNavBar -->
+<nav class="w-full top-0 z-50 bg-[#fff8f6] dark:bg-[#2e1505] bg-gradient-to-b from-[#fff1eb] to-transparent sticky">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<span class="text-2xl font-bold text-[#6f4627] dark:text-[#ffdbc9] tracking-tighter">Cookiefy</span>
+<div class="hidden md:flex items-center gap-8 font-['Plus_Jakarta_Sans'] font-medium text-sm tracking-tight">
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">Cookies</a>
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">Freshly Baked</a>
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">Blog</a>
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">About Us</a>
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="relative scale-105 transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] text-[#6f4627] dark:text-[#ffdbc9] font-bold border-b-2 border-[#8b5e3c] pb-1">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute -top-2 -right-2 bg-primary text-on-primary text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold">2</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-6 py-12">
+<header class="mb-12">
+<h1 class="text-5xl font-extrabold tracking-tight text-primary mb-2">Your Cookie Box</h1>
+<p class="text-on-surface-variant font-medium">Review your artisanal selection before we bake them fresh for you.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Cart Items List -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Item 1 -->
+<div class="flex flex-col sm:flex-row items-center gap-6 p-6 bg-surface-container-low rounded-xl group transition-all duration-300 hover:bg-surface-container">
+<div class="w-32 h-32 flex-shrink-0 rounded-xl overflow-hidden bg-surface-container-highest">
+<img alt="Triple Chocolate Cookie" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Macro close-up of a thick triple chocolate chip cookie with melting dark chocolate chunks and a soft doughy texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_gvPrm2lW6cbaNZcOfqyu2aRgSTAL0O31ZvoeJ3QRKKdgNlDx398eGZDocIgyX3qlh8jyAmlIwMPZfPIXBFUoTg1uLAjzJjs3Z_bdMTiZw2mcFTK2euxp0QHPyHNilENUk2D_zEpWGnlpuA0ZHUqY8aWao-Oc6XhSTxd6CCYnVX2fnZoI0-xlFVmAsoAwrMca5VGn8nfn5u8Ty198Iu-lhL6mDmL0Xruozk7fKkxi6YYNU9P4XEJDFhlzIYvhNWLO_SJ065-WUw"/>
+</div>
+<div class="flex-grow text-center sm:text-left">
+<h3 class="text-xl font-bold text-primary mb-1">Triple Chocolate</h3>
+<p class="text-sm text-on-surface-variant mb-4">Dark, milk, and white chocolate chunks in a cocoa-infused dough.</p>
+<div class="flex items-center justify-center sm:justify-start gap-4">
+<button class="text-error flex items-center gap-1 text-xs font-semibold hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="delete">delete</span>
+                                Remove
+                            </button>
+<button class="text-on-surface-variant flex items-center gap-1 text-xs font-semibold hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="favorite">favorite</span>
+                                Save for later
+                            </button>
+</div>
+</div>
+<div class="flex flex-col items-center sm:items-end gap-4 min-w-[120px]">
+<span class="text-lg font-bold text-primary">$4.50</span>
+<div class="flex items-center bg-surface-container-highest rounded-full px-2 py-1">
+<button class="p-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+<span class="px-4 font-bold text-sm">2</span>
+<button class="p-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col sm:flex-row items-center gap-6 p-6 bg-surface-container-low rounded-xl group transition-all duration-300 hover:bg-surface-container">
+<div class="w-32 h-32 flex-shrink-0 rounded-xl overflow-hidden bg-surface-container-highest">
+<img alt="Sea Salt Caramel Cookie" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Golden brown cookie topped with a swirl of caramel and large flakes of sea salt against a warm wooden background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgp6gojF98Rg90o4jSVqX5MZR58E4kX9hqTJ7SUUGX8tuEK1otesf8kYtSZiy0K25lJ65IjTAFN4sk0T3QYyq2y84-i4KXE5xpQQ51nGSU6wlthqIPfAnJWK0-IhI65mXCYb1-L4i5zu2lRv0RjQ7VmId0n6sTjvpKV4WxCoUhWtUJ7Y1uWeR_qG4m53_5j1S_Po5ENOvKsL6lJZ6prB3GQhzmKyGk5MAqK66vC8kw7J0RLUHbj0_odnvxJFpVoJ0AW0-ProHbyA"/>
+</div>
+<div class="flex-grow text-center sm:text-left">
+<h3 class="text-xl font-bold text-primary mb-1">Sea Salt Caramel</h3>
+<p class="text-sm text-on-surface-variant mb-4">Buttery shortbread base with oozing caramel and Maldon sea salt.</p>
+<div class="flex items-center justify-center sm:justify-start gap-4">
+<button class="text-error flex items-center gap-1 text-xs font-semibold hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="delete">delete</span>
+                                Remove
+                            </button>
+<button class="text-on-surface-variant flex items-center gap-1 text-xs font-semibold hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="favorite">favorite</span>
+                                Save for later
+                            </button>
+</div>
+</div>
+<div class="flex flex-col items-center sm:items-end gap-4 min-w-[120px]">
+<span class="text-lg font-bold text-primary">$4.75</span>
+<div class="flex items-center bg-surface-container-highest rounded-full px-2 py-1">
+<button class="p-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+<span class="px-4 font-bold text-sm">1</span>
+<button class="p-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty state hint or newsletter inside a "soft lift" card -->
+<div class="p-8 bg-surface-container-lowest rounded-xl border border-outline-variant/15 text-center">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-2" data-icon="bakery_dining">bakery_dining</span>
+<h4 class="text-lg font-bold text-primary">Craving more?</h4>
+<p class="text-sm text-on-surface-variant mb-6">Add 3 more cookies to unlock the "Baker's Dozen" discount!</p>
+<a class="inline-flex items-center text-sm font-bold text-primary-container hover:underline underline-offset-4 transition-all" href="#">
+                        Browse the bakery
+                        <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Order Summary -->
+<aside class="lg:col-span-4 sticky top-32">
+<div class="bg-surface-container-highest p-8 rounded-xl">
+<h2 class="text-2xl font-bold text-primary mb-8">Order Summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="text-sm font-medium">Subtotal</span>
+<span class="font-bold text-on-surface">$13.75</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="text-sm font-medium">Shipping Estimate</span>
+<span class="font-bold text-on-surface">$5.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="text-sm font-medium">Tax</span>
+<span class="font-bold text-on-surface">$1.12</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex justify-between items-center">
+<span class="text-lg font-bold text-primary">Total</span>
+<span class="text-2xl font-extrabold text-primary">$19.87</span>
+</div>
+</div>
+<!-- Promo Code -->
+<div class="mb-8">
+<label class="block text-xs font-bold text-primary uppercase tracking-widest mb-2">Promo Code</label>
+<div class="flex gap-2">
+<input class="flex-grow bg-surface-container-lowest border-none rounded-full px-6 py-3 text-sm focus:ring-2 focus:ring-primary" placeholder="FRESH20" type="text"/>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full text-xs font-bold hover:scale-105 transition-transform">Apply</button>
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full py-5 bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-full font-bold text-lg shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+                        Proceed to Checkout
+                        <span class="material-symbols-outlined" data-icon="arrow_forward_ios">arrow_forward_ios</span>
+</button>
+<div class="mt-8 flex flex-col items-center gap-4">
+<div class="flex gap-4 opacity-50 grayscale hover:grayscale-0 transition-all cursor-default">
+<span class="material-symbols-outlined text-2xl" data-icon="credit_card">credit_card</span>
+<span class="material-symbols-outlined text-2xl" data-icon="payments">payments</span>
+<span class="material-symbols-outlined text-2xl" data-icon="account_balance">account_balance</span>
+</div>
+<p class="text-[10px] text-on-surface-variant font-medium text-center px-4">
+                            Secure encrypted checkout. Our kitchen follows strict allergen control protocols.
+                        </p>
+</div>
+</div>
+<!-- Assistance Card -->
+<div class="mt-6 p-6 bg-surface-container-low rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="support_agent">support_agent</span>
+<div>
+<h4 class="text-sm font-bold text-primary mb-1">Need help with your box?</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                            Our master baker is online to help you customize your order or answer dietary questions.
+                        </p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fff1eb] dark:bg-[#3d1f0a] rounded-t-[3rem] w-full mt-20 font-['Be_Vietnam_Pro'] text-sm">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="text-xl font-bold text-[#6f4627] dark:text-[#ffdbc9]">Cookiefy</span>
+<p class="mt-2 text-[#8b5e3c] opacity-80 max-w-xs">Handcrafting digital moments of sweetness since 2024.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 text-[#8b5e3c] dark:text-[#ffdbc9]">
+<a class="opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Privacy Policy</a>
+<a class="opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Terms of Service</a>
+<a class="opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Shipping Info</a>
+<a class="opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Returns</a>
+</div>
+<div class="mt-8 md:mt-0 text-center md:text-right">
+<p class="text-[#8b5e3c] dark:text-[#ffdbc9] font-medium">© 2024 Cookiefy Artisanal Bakery. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
