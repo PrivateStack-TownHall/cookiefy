@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cookiefy - Bite the Happiness</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#2e1505",
+                    "secondary-container": "#efe0cd",
+                    "on-secondary-fixed-variant": "#4f4538",
+                    "surface-container-low": "#fff1eb",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#805533",
+                    "outline": "#83746b",
+                    "outline-variant": "#d5c3b8",
+                    "on-primary-fixed": "#301400",
+                    "primary-fixed-dim": "#f4bb92",
+                    "secondary-fixed-dim": "#d2c4b2",
+                    "secondary-fixed": "#efe0cd",
+                    "on-secondary-fixed": "#221a0f",
+                    "on-secondary-container": "#6d6354",
+                    "on-primary-fixed-variant": "#653d1e",
+                    "surface-bright": "#fff8f6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#feb4a6",
+                    "on-surface": "#2e1505",
+                    "primary-fixed": "#ffdcc5",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#ffd0b8",
+                    "on-tertiary-fixed-variant": "#6c382f",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#fff8f6",
+                    "background": "#fff8f6",
+                    "secondary": "#675d4e",
+                    "on-surface-variant": "#51443c",
+                    "tertiary": "#764137",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#360e08",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#ffe3d1",
+                    "primary": "#6f4627",
+                    "surface-variant": "#ffdbc9",
+                    "surface-container-high": "#ffe3d4",
+                    "primary-container": "#8b5e3c",
+                    "on-tertiary-container": "#ffe1db",
+                    "on-error": "#ffffff",
+                    "surface-container": "#ffeae0",
+                    "inverse-surface": "#472917",
+                    "inverse-on-surface": "#ffede5",
+                    "surface-container-highest": "#ffdbc9",
+                    "tertiary-fixed": "#ffdad3",
+                    "tertiary-container": "#93584d",
+                    "inverse-primary": "#f4bb92"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #fff8f6; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .crumb-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+        }
+    </style>
+</head>
+<body class="text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<nav class="sticky top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-sm dark:shadow-none transition-colors duration-300">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto font-['Plus_Jakarta_Sans'] tracking-tight">
+<div class="text-2xl font-bold text-[#4A2C1A] dark:text-[#F5E6D3]">Cookiefy</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#8B5E3C] font-bold border-b-2 border-[#8B5E3C] pb-1" href="#">Cookies</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Freshly Baked</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Blog</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">About Us</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:scale-105 transition-transform duration-200 text-[#8B5E3C]">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="relative">
+<div class="absolute inset-0 crumb-texture pointer-events-none"></div>
+<section class="relative overflow-hidden pt-20 pb-32 px-8 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 space-y-8">
+<div class="inline-flex items-center px-4 py-2 rounded-full bg-tertiary-container text-on-tertiary-container text-xs font-bold tracking-widest uppercase">
+                    New Batch Just Out
+                </div>
+<h1 class="text-7xl font-extrabold font-headline text-on-background tracking-tighter leading-none">
+                    Bite the <br/><span class="text-primary">Happiness</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-lg leading-relaxed font-body">
+                    Handcrafted artisanal cookies baked with premium dark chocolate and a sprinkle of magic. Delivered warm to your doorstep.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="rounded-full bg-primary-container text-on-primary-container px-10 py-5 font-bold text-lg hover:scale-105 transition-all duration-300 shadow-xl shadow-primary-container/20">
+                        Shop All Cookies
+                    </button>
+<button class="rounded-full border-2 border-outline-variant px-10 py-5 font-bold text-lg text-primary hover:bg-surface-container transition-colors">
+                        Our Story
+                    </button>
+</div>
+<div class="flex items-center gap-4 pt-8">
+<div class="flex -space-x-4">
+<img class="w-12 h-12 rounded-full border-4 border-surface shadow-sm" data-alt="portrait of a smiling woman holding a cookie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoZF7Ey8m1mZ4gFf630kCP64SMfpmp97nYnTt_YXmQ8CMk712pGI7vgptmSU_Qn88xrttG7vWkUUkfhvLmnQu-GL_-dKj6vZuRcei31H731qZZGXBvGphwZOWVig5tEzPQIM6O86BVC0WwUvjCsA1GqbS6LV_shmpff32B6wHVbEd9Cgogl4Hzv4BzLivjpNIus09p9nGgzK7FqqXmwZ2SckN2oTcBRZP0cnRChG1IQGPDr2WzP1a8LqXc1LW56ECSMwIwvEp1RQ"/>
+<img class="w-12 h-12 rounded-full border-4 border-surface shadow-sm" data-alt="portrait of a cheerful man enjoying a snack" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwwOYayw9uBmvFoisEh-GQsFjXAJLityIrYfSbgc74HH7kE-vJwdSEO5m_SqTOin00cOB6IZjZQ6ovT81RGOfZEHI4a6gBREP3-zXH-ljj-hBSDLNme-fcFnE1dwBvOrx5Ta8F070UV3-_XMR4-RldEuzPIDc2SpB9yfcEKM6DnMpzDhhdNewVTBFI-kQEUFF-FfIkjgxiEF26JvPToLsfWZtDSD4QCgpQSmwcZJikkfsGQLoTb9y7kmCOlEM44o79SnAd0Km8yA"/>
+<img class="w-12 h-12 rounded-full border-4 border-surface shadow-sm" data-alt="close-up portrait of a happy young person" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa7PXH8mkEFH1qhnwm5pQ7UGdBolrFmjt122PhimNkqElPpFO3PbE6QrKdKJxvzLBR9UwCYwpzziNmMD8__jHhICeTIL_jep-XW6w5dzcWCgWFm1MHxZOb0TyYBB8F8v2vIP7uL7yQ7Mbg1dQLMFJG1gFRMiosheD7PdSpFlBlFl2816c-DKTjhT6Fr65tIwm1MhabJlafu5GLr-eQKTyuCzF35nLWP8jg33LmnrCcdTjHdsZLxPij4pimY3abR3WQNrUO-v5gOw"/>
+</div>
+<p class="text-sm font-medium text-on-surface-variant">
+<span class="text-primary font-bold">2,000+</span> Happy Munchers
+                    </p>
+</div>
+</div>
+<div class="lg:col-span-6 relative">
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-primary-fixed/30 rounded-full blur-3xl"></div>
+<div class="relative z-10 scale-110 lg:translate-x-12">
+<img class="rounded-xl shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-700 ease-out" data-alt="ultra close up of a giant gooey chocolate chip cookie breaking in half with melting chocolate chunks on a parchment paper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1wU-8uw4Gzq8g_f9rFyorQFPQzte3esY6wGl0R53hsSF-7Tw5LQPcLidbjnczYrnXsBmKCIHpMRVi2psCBQdLxSEKb_SGTdpyrztiRZhjxygiLZvUdiq_zll4XsTD2bly09gdacgMdUIfHaPG4zhgd4TmNkhrkrrNB6JqjtTNRQOJ_bQQufe1yz7CkNNe0LL-QNm9BaowVUGqQgxxrB3l1-URnoQgkHKq-n6OgF7enN2lawQnGO5KvT-7aVfn2ft_lINYypFLhQ"/>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-lg shadow-2xl flex items-center gap-4 animate-bounce duration-[3000ms]">
+<div class="bg-accent p-3 rounded-full bg-[#fdd835]">
+<span class="material-symbols-outlined text-on-background" data-icon="stars">stars</span>
+</div>
+<div>
+<p class="font-bold text-on-surface leading-tight">Voted Best</p>
+<p class="text-xs text-on-surface-variant">Cookie in the City</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-container py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-4xl font-extrabold font-headline text-on-background">The Fan Favorites</h2>
+<p class="text-on-surface-variant mt-2 font-body">Our all-time bestsellers, baked fresh every morning.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group relative bg-surface-container-low p-6 rounded-xl transition-all duration-300 hover:shadow-2xl">
+<div class="h-48 mb-8 relative">
+<img class="absolute -top-12 left-1/2 -translate-x-1/2 h-52 object-contain drop-shadow-2xl transition-transform group-hover:scale-110" data-alt="overhead shot of a single thick chocolate sea salt cookie on a cream background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVf0KZovc_GKgaJ_cu9W_sXAn4MbLbbHLTHhb3xhn9wbkCImi-MWOj51N243Ow-qsnNzjjA9JqK-jmHH_9d3esrct8ZWKi7MIqv2AYDXhjqeFuhTjZTOAm3Bmc8nfVMDlSrpDEHcZUnrBe9de_6A6JXfK9qxftXbygJUqyPZnFHmlwW0B3yOOXmOn7Vv0JU6R8syRW-7N1L--pYq6EdYjb603lV_1gpUfF5uIj4ZO3BMw-zebL0uP_CroNAmckGn-tBILD1jH4IQ"/>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-xl font-headline">Classic Chunk</h3>
+<span class="font-bold text-primary">$4.50</span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Loaded with dark chocolate chunks and Maldon sea salt.</p>
+<button class="w-full mt-4 py-3 rounded-full bg-secondary-container text-on-secondary-container font-bold text-sm flex items-center justify-center gap-2 group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                                Add to Box <span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="group relative bg-surface-container-low p-6 rounded-xl transition-all duration-300 hover:shadow-2xl">
+<div class="h-48 mb-8 relative">
+<img class="absolute -top-12 left-1/2 -translate-x-1/2 h-52 object-contain drop-shadow-2xl transition-transform group-hover:scale-110" data-alt="red velvet cookie with white chocolate chips and soft cream filling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASDn15rOcnCoqYJ8ePAgmtAzRZQASKGLLrNeG8YC_i0AGdNFApEpD3i8Gs3lkwxPlLFC6MYCM4XnzPh2At4WTzYxS83jS9lfBK36xXpthN1YWgzbLutvCwqbWpPBcNbG1cgtwoc7-qra5U6wP4EuJnxjZh8kRUfQ2ZOGwXCrPsq2W3eU8pGsRAipERS_hUiu0Wg_P9WCTWg_V9jKNHA2nmIb6R9fUGOZ0395up2oAv8yh5MB_0JMp9_RhKlIBGGtUe7A1Dki3FgQ"/>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-xl font-headline">Red Velvet</h3>
+<span class="font-bold text-primary">$5.00</span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Velvety cocoa base with a gooey white chocolate core.</p>
+<button class="w-full mt-4 py-3 rounded-full bg-secondary-container text-on-secondary-container font-bold text-sm flex items-center justify-center gap-2 group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                                Add to Box <span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<div class="absolute top-4 left-4 bg-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold text-on-tertiary-container tracking-wider uppercase">Bestseller</div>
+</div>
+<div class="group relative bg-surface-container-low p-6 rounded-xl transition-all duration-300 hover:shadow-2xl">
+<div class="h-48 mb-8 relative">
+<img class="absolute -top-12 left-1/2 -translate-x-1/2 h-52 object-contain drop-shadow-2xl transition-transform group-hover:scale-110" data-alt="double chocolate cookie with molten core and hazelnut toppings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjSYxVU03RxsRzb63CpfZTJIiP-HQ0xj6qrj0WxGgr5zaWK21PzWkXVx7IGb7rfVxESL92sekvYOrDB7Oyvkz9EtQ-JfvfOVcPYVPNb7RXIW9ULdjtspCOZuHk1eCVh3DsbOpzpwBlii-dMHOy11lKuQwtuQQkOSdxdF7xWETgyfRwC-p5CuTCW7dkRd1sKOzUR4hjDcpZ0l6UKj-6VFGV7qEh89O4tqYTMDk7q2n8hzt0K0r_bjGNLODIUpL50E6EKW8AtBNmag"/>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-xl font-headline">Triple Nut</h3>
+<span class="font-bold text-primary">$5.50</span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Hazelnut, almond, and macadamia with dark fudge.</p>
+<button class="w-full mt-4 py-3 rounded-full bg-secondary-container text-on-secondary-container font-bold text-sm flex items-center justify-center gap-2 group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                                Add to Box <span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="group relative bg-surface-container-low p-6 rounded-xl transition-all duration-300 hover:shadow-2xl">
+<div class="h-48 mb-8 relative">
+<img class="absolute -top-12 left-1/2 -translate-x-1/2 h-52 object-contain drop-shadow-2xl transition-transform group-hover:scale-110" data-alt="birthday cake sprinkle cookie with colorful confetti and white icing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8vQxIZFQgcq8PLJynM4cW_2GMV1jWFat3zNDuCmXyiuopyc1m7ARtTELO4UiIs141pPXZvDLt16ArYrtOATuEZA0bQew7tPWPYKH4JQUniVfxCGOAijF9AL-r1HUzE-WIMNzBbXtZZttZqj7BdTr7btc38zB2QGPxXWPEyHUeRSYHZd9Ak1JTDGlVpM3hM36oI48BUQonCAO3AGB40TusTtm1llHUo0mo_KCrqA_lWnhA3aGWCfbhU6UCsWBAzZx0itDhuEm5mw"/>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-xl font-headline">Funfetti Joy</h3>
+<span class="font-bold text-primary">$4.50</span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">A celebration in every bite with rainbow sprinkles.</p>
+<button class="w-full mt-4 py-3 rounded-full bg-secondary-container text-on-secondary-container font-bold text-sm flex items-center justify-center gap-2 group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+                                Add to Box <span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-8 py-24 grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 relative">
+<div class="rounded-xl bg-primary aspect-video overflow-hidden shadow-2xl relative group">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="baker taking a tray of golden brown cookies out of a rustic oven with steam rising" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg2aPrHSA8saVyponijT8z_t9wQQieEOwoIJ3CRwLytakUJeugGBYHISUAaR6Sl-tBGG5P5Eoz5uT9Gmw3IBKlEcT4Os_oUfgr8iZItoBL-5bAikDQZiVe25_YYpUbGOP6hMrla5dxEIQqLAmdc_yJ0xhdUbMAcrDYp9PTSUElP-t3M8i9Y8Nx3G71lnXgQlI1TpiEKlBXsafNxyd0Gf6ahmNAE8GC9iM26Aqs3JY16YzNna8X7csloz-nYXJnDu6QjrcGPtoy6g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 to-transparent flex items-end p-8">
+<div class="flex items-center gap-6 text-surface">
+<div class="w-16 h-16 rounded-full border-2 border-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+<div>
+<p class="font-bold text-lg">Watch Our Process</p>
+<p class="text-sm opacity-80">From oven to your door in 45 minutes.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-surface-container-highest rounded-full flex items-center justify-center p-8 text-center rotate-12 shadow-lg border border-outline-variant/10">
+<p class="font-headline font-bold text-primary leading-tight">Only 12 Bundles Left Today!</p>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-8">
+<h2 class="text-5xl font-extrabold font-headline text-on-background leading-tight">Freshly Baked &amp;<br/>Ready for Delivery</h2>
+<p class="text-lg text-on-surface-variant font-body">Our signature 'Baker's Choice' box is prepared every hour. We use temperature-controlled packaging to ensure that when you open the box, it still feels like they just left the oven.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-xs font-bold" data-icon="check">check</span>
+</div>
+<span class="font-medium">Organic, locally-sourced ingredients</span>
+</li>
+<li class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-xs font-bold" data-icon="check">check</span>
+</div>
+<span class="font-medium">Zero artificial preservatives</span>
+</li>
+<li class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-xs font-bold" data-icon="check">check</span>
+</div>
+<span class="font-medium">Eco-friendly biodegradable packaging</span>
+</li>
+</ul>
+<button class="w-full sm:w-auto rounded-full bg-primary text-on-primary px-12 py-5 font-bold text-lg flex items-center justify-center gap-3 hover:bg-primary-container transition-colors shadow-lg">
+                    Order Fresh Batch Now
+                    <span class="material-symbols-outlined" data-icon="timer">timer</span>
+</button>
+</div>
+</section>
+<section class="bg-surface-container-low py-24 overflow-hidden relative">
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="text-center mb-16 max-w-2xl mx-auto">
+<h2 class="text-4xl font-extrabold font-headline mb-4">Muncher Testimonials</h2>
+<p class="text-on-surface-variant">Don't just take our word for it—listen to the cookie monsters.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant leading-relaxed font-body">"I've tried every premium cookie in NYC, but Cookiefy's Triple Nut is on a completely different level. The delivery was so fast!"</p>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-stone-200"></div>
+<div>
+<p class="font-bold text-sm">Sarah Jenkins</p>
+<p class="text-xs text-on-surface-variant">Food Blogger</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant leading-relaxed font-body">"The 'Bite the Happiness' slogan isn't a lie. Opening that warm box on a Friday evening is my new favorite ritual."</p>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-stone-200"></div>
+<div>
+<p class="font-bold text-sm">Marcus Chen</p>
+<p class="text-xs text-on-surface-variant">Verified Buyer</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant leading-relaxed font-body">"Perfectly crisp edges with a soft, doughy center. Exactly how a cookie should be. 10/10 recommendation!"</p>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-stone-200"></div>
+<div>
+<p class="font-bold text-sm">Elena Rodriguez</p>
+<p class="text-xs text-on-surface-variant">Pastry Chef</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute -right-20 bottom-10 w-64 opacity-20 lg:opacity-100">
+<div class="relative w-full aspect-square bg-primary-fixed/40 rounded-full flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-9xl text-primary" data-icon="cookie">cookie</span>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-8 py-24 text-center">
+<div class="bg-primary-container text-on-primary-container p-16 rounded-xl relative overflow-hidden">
+<div class="absolute inset-0 crumb-texture"></div>
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-24 h-24 mb-6 relative">
+<div class="absolute inset-0 bg-surface/20 rounded-full animate-ping"></div>
+<div class="relative w-full h-full bg-surface-container-lowest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-primary" data-icon="sentiment_very_satisfied">sentiment_very_satisfied</span>
+</div>
+</div>
+<h2 class="text-4xl md:text-5xl font-extrabold font-headline mb-6">Join the Cookie Club</h2>
+<p class="text-xl mb-10 opacity-90 max-w-xl">Get 15% off your first box and weekly updates on new artisanal flavors.</p>
+<form class="flex flex-col sm:flex-row gap-4 w-full max-w-lg">
+<input class="flex-1 rounded-full px-8 py-5 border-none bg-surface text-on-surface focus:ring-4 focus:ring-primary-fixed" placeholder="Enter your email" type="email"/>
+<button class="rounded-full bg-on-background text-surface px-10 py-5 font-bold hover:scale-105 transition-transform">
+                            Subscribe
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full rounded-t-[3rem] mt-20 bg-stone-100 dark:bg-stone-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full font-['Plus_Jakarta_Sans'] text-sm">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<span class="text-xl font-black text-[#4A2C1A] dark:text-[#F5E6D3] mb-4 block">Cookiefy</span>
+<p class="text-stone-500 dark:text-stone-400 max-w-xs mb-4">Baking happiness into every bite, delivered daily to your door.</p>
+<div class="flex gap-4 justify-center md:justify-start">
+<span class="material-symbols-outlined text-[#8B5E3C] cursor-pointer hover:scale-110 transition-transform" data-icon="public">public</span>
+<span class="material-symbols-outlined text-[#8B5E3C] cursor-pointer hover:scale-110 transition-transform" data-icon="alternate_email">alternate_email</span>
+<span class="material-symbols-outlined text-[#8B5E3C] cursor-pointer hover:scale-110 transition-transform" data-icon="share">share</span>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16">
+<div class="flex flex-col gap-3 items-center md:items-start">
+<h4 class="font-bold text-[#8B5E3C]">Shop</h4>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">Bestsellers</a>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">Seasonal</a>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">Bundles</a>
+</div>
+<div class="flex flex-col gap-3 items-center md:items-start">
+<h4 class="font-bold text-[#8B5E3C]">Support</h4>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">Shipping Info</a>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">Contact Us</a>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">FAQ</a>
+</div>
+<div class="flex flex-col gap-3 items-center md:items-start">
+<h4 class="font-bold text-[#8B5E3C]">Legal</h4>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-[#8B5E3C] transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+<div class="px-12 pb-12 w-full flex justify-center border-t border-stone-200 dark:border-stone-800 pt-8">
+<p class="text-stone-500 dark:text-stone-400 font-['Plus_Jakarta_Sans'] text-sm">© 2024 Cookiefy. The Artisanal Batch.</p>
+</div>
+</footer>
+</body></html>
