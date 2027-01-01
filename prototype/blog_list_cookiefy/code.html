@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Baking Stories &amp; Cookie Tips | Cookiefy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#805533",
+                    "on-surface-variant": "#51443c",
+                    "on-secondary-container": "#6d6354",
+                    "secondary": "#675d4e",
+                    "outline": "#83746b",
+                    "inverse-primary": "#f4bb92",
+                    "secondary-fixed-dim": "#d2c4b2",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#846300",
+                    "inverse-surface": "#472917",
+                    "on-background": "#2e1505",
+                    "background": "#fff8f6",
+                    "surface-container-low": "#fff1eb",
+                    "tertiary-fixed": "#ffdf9b",
+                    "surface-container": "#ffeae0",
+                    "surface-container-highest": "#ffdbc9",
+                    "surface-dim": "#ffd0b8",
+                    "on-primary-fixed": "#301400",
+                    "tertiary": "#664c00",
+                    "on-tertiary-container": "#ffe5b2",
+                    "on-surface": "#2e1505",
+                    "surface-bright": "#fff8f6",
+                    "surface-variant": "#ffdbc9",
+                    "secondary-container": "#efe0cd",
+                    "on-primary-container": "#ffe3d1",
+                    "on-tertiary-fixed": "#251a00",
+                    "surface-container-high": "#ffe3d4",
+                    "primary-container": "#8b5e3c",
+                    "on-secondary-fixed-variant": "#4f4538",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "primary": "#6f4627",
+                    "inverse-on-surface": "#ffede5",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#efe0cd",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#edc157",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#653d1e",
+                    "on-tertiary-fixed-variant": "#5b4300",
+                    "primary-fixed": "#ffdcc5",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#f4bb92",
+                    "outline-variant": "#d5c3b8",
+                    "surface": "#fff8f6",
+                    "on-secondary-fixed": "#221a0f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #fff8f6; color: #2e1505; }
+      h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+      .editorial-shadow { box-shadow: 0 20px 40px -20px rgba(46, 21, 5, 0.08); }
+      .glass-card { background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopNavBar from Shared Components -->
+<header class="w-full top-0 z-50 bg-gradient-to-b from-[#fff1eb] to-transparent">
+<nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-[#6f4627] dark:text-[#ffdbc9] tracking-tighter">Cookiefy</div>
+<div class="hidden md:flex gap-8 items-center font-['Plus_Jakarta_Sans'] font-medium text-sm tracking-tight">
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">Cookies</a>
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">Freshly Baked</a>
+<a class="text-[#6f4627] dark:text-[#ffdbc9] font-bold border-b-2 border-[#8b5e3c] hover:text-[#ffd166] transition-colors duration-300" href="#">Blog</a>
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">About Us</a>
+<a class="text-[#8b5e3c] dark:text-[#d5c3b8] hover:text-[#ffd166] transition-colors duration-300" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="scale-105 transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] text-[#8b5e3c] dark:text-[#ffdbc9]">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="md:hidden text-[#8b5e3c]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12">
+<!-- Hero Section -->
+<section class="mb-20">
+<div class="flex flex-col gap-4 text-center md:text-left mb-12">
+<span class="uppercase tracking-[0.2em] text-xs font-bold text-primary opacity-60">The Artisanal Journal</span>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-primary">Baking Stories &amp; Cookie Tips</h1>
+<p class="text-on-surface-variant max-w-2xl text-lg font-light leading-relaxed">Discover the secrets behind the perfect golden brown edge, the science of chocolate melting points, and stories from our kitchen to yours.</p>
+</div>
+<!-- Featured Post -->
+<div class="relative group overflow-hidden rounded-xl bg-surface-container editorial-shadow h-[500px] md:h-[600px] flex items-end">
+<img alt="Featured Article Background" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="close-up of artisan chocolate chip cookies stacked on a linen napkin with crumbs and chocolate chunks in warm kitchen lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKeighULlFsXq0G6bQYDUGm6I9VknIptwNYv9eG8Hd_B7gdpMGtVwKZMNNN4yNqeepnabvW4aR0k3puvh1xkLlzivU0gq8Xu80TCZPRJ2GN8BNd3dFqqoK6YLG47GhHvZDl5nEQ9Xym3iAS0TN3ECiZzyS6iEH4_MArh2NsmZOIEMlG33FEqmTp6p0Q-IvGjku3OkOi7vgpn5YUByAYR3GcDdCuIYjCmHSVX2sYBdX2rm1tUvn8-solISoSEWkhzyUZpLNuOfz8g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent"></div>
+<div class="relative z-10 p-8 md:p-16 max-w-3xl">
+<span class="inline-block px-4 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-xs font-bold mb-6">Recipes</span>
+<h2 class="text-3xl md:text-5xl font-bold text-surface-container-lowest leading-tight mb-6">Mastering the Brown Butter Technique for Irresistible Aroma</h2>
+<p class="text-surface-variant/90 text-lg mb-8 line-clamp-2">Learn why browning your butter is the single most important step for cookies that taste like they were made in a professional patisserie.</p>
+<a class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-primary text-on-primary font-semibold hover:scale-105 transition-transform duration-300" href="#">
+                        Read Featured Story
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="mb-16">
+<div class="flex flex-wrap items-center justify-center gap-3">
+<button class="px-8 py-3 rounded-full bg-primary text-on-primary font-bold transition-all shadow-lg">All</button>
+<button class="px-8 py-3 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-highest transition-all font-medium">Baking Tips</button>
+<button class="px-8 py-3 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-highest transition-all font-medium">Recipes</button>
+<button class="px-8 py-3 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-highest transition-all font-medium">Lifestyle</button>
+</div>
+</section>
+<!-- Article Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img alt="Article thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="hand dipping a chunky chocolate chip cookie into a glass of cold milk with splash droplets in soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4k0TdBBNiR1N4HfZ-Yo57BV1D8bVaVW1rFq4liCPXLqOr94ShjE8TmrOwmd4nclLOe1mf8mZSvVx9Q2rYISNbn3vlT6usmVdDD6UdSG_O_ddvmdYi1S48Q4DyDHeMlJ8iP_eKgDXYq7OMMMo-7B27sR0s-PL-fPyn4omqfDqXDir0ay0fe9NM7WSUz50AODYSd6pH1b6Wuvtp9xbdbOeISM9uXtZ0rOjcs-hpNW2v1eHdT9_BYLHkwEIT1Dw75xbJCRsyqETtrA"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full glass-card text-primary text-[10px] uppercase font-extrabold tracking-widest border border-outline-variant/30">Baking Tips</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-snug">The Science of Chill: Why Dough Needs Rest</h3>
+<p class="text-on-surface-variant font-light mb-6 line-clamp-3">Patience is the secret ingredient. We dive deep into what happens to fats and sugars when they spend 24 hours in the fridge.</p>
+<a class="mt-auto flex items-center gap-2 text-primary font-bold text-sm group/link" href="#">
+                    Read More 
+                    <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1">east</span>
+</a>
+</article>
+<!-- Card 2 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img alt="Article thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="artistic top-down view of different flours, sugars, and organic eggs arranged on a wooden table with scattered crumbs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_vN_1ZZNdznnXZ8WHUlmumwZyf21q3zqj909p2pKmq5gtNuZEDen5SaVyChrV4cA6L5J5geFkypP-t4q0J0jejfMOIkdW9SfO1t_Y9FwsvdzUewgdjRKJIKg05iO5yGRHHVYETfGE7ey1L5-Sd_ZEuJJ-FwQvIIu8gZNU6ARvNnSB-huVNOlGfYfDwaP65uComLzeAVhud7rg_wIkNhuwJaghvsZGNWRsVbhX7GvdlrXMY2M104tj9TrEPTjMf2wR7IABvnSYRA"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full glass-card text-primary text-[10px] uppercase font-extrabold tracking-widest border border-outline-variant/30">Lifestyle</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-snug">Morning Rituals: The Perfect Coffee Pairing</h3>
+<p class="text-on-surface-variant font-light mb-6 line-clamp-3">Finding the balance between a dark roast and a sea-salt chocolate chip cookie. It's more than a snack; it's a ceremony.</p>
+<a class="mt-auto flex items-center gap-2 text-primary font-bold text-sm group/link" href="#">
+                    Read More 
+                    <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1">east</span>
+</a>
+</article>
+<!-- Card 3 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img alt="Article thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="macro photograph of sea salt flakes falling onto a warm dark chocolate cookie with gooey texture and steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5MgiRt4Ht-gGD9uEYKQ4Oj8PR34QiLbNIuaMgXdUk-cg8vWuxa2iB9qXca3VfPPIKToEnqYTgQ-Y5ewOBNqbY3vmfIk6sBMtmUIARcHtpaLNYInCEpjYoiPzFmws8jSkuHqGbk0mAcUqA0zkEFkUXK8FTdNyTT75vjLtywCdWdsdTfiLLcDQq9dqH27UfTkJJ0F_IeQr5tAsRWSVTB9xV-ZD8e21SAtYJbGofC6guoNNYFEpfgj3_hXxVGFZQb1budtG-iYdvUw"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full glass-card text-primary text-[10px] uppercase font-extrabold tracking-widest border border-outline-variant/30">Recipes</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-snug">Sea Salt &amp; Dark Cocoa: A Love Story</h3>
+<p class="text-on-surface-variant font-light mb-6 line-clamp-3">Why salt is essential for sweet treats. A step-by-step guide to our most requested seasonal recipe ever.</p>
+<a class="mt-auto flex items-center gap-2 text-primary font-bold text-sm group/link" href="#">
+                    Read More 
+                    <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1">east</span>
+</a>
+</article>
+<!-- Card 4 (Asymmetric shift) -->
+<article class="flex flex-col group cursor-pointer md:mt-12">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img alt="Article thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="cozy bakery interior with warm glowing lights, wooden shelves filled with glass jars, and a copper espresso machine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_1oVXBE09gNvgKl22rcGzFXk3N9ZKfQrj9s7YdWBNX5PmHY2GfapkFa2R1HIsyBrIeQ127mk3qhC9nrOyeIsCC8xLk1SxsXR6cCV6ORZCZqpo2yZbiSIEH2sygd_lJdzoRYQkmeKSpKcPAGZCRw812UtCFMXV3dJNFa3xgJkv2bWoutwOxTi8juN8shP7d-3Y94AOYvaHo9x9hypssljMSAfYChWVaWNMCfrGlM6uBHM-j98lU4ysD87uh6aTnitasM22tpHsSA"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full glass-card text-primary text-[10px] uppercase font-extrabold tracking-widest border border-outline-variant/30">Lifestyle</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-snug">Inside the Kitchen: Our Artisanal Roots</h3>
+<p class="text-on-surface-variant font-light mb-6 line-clamp-3">Tracing back to the small garage oven where Cookiefy first began its journey to your doorstep.</p>
+<a class="mt-auto flex items-center gap-2 text-primary font-bold text-sm group/link" href="#">
+                    Read More 
+                    <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1">east</span>
+</a>
+</article>
+<!-- Card 5 -->
+<article class="flex flex-col group cursor-pointer md:mt-12">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img alt="Article thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="selection of colorful vegan cookies arranged on a pastel background with organic textures and minimalist styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa82QRm9gq-0N56Zxt0KHSJZO_BdoY912RQGlzY_w0VNrGP2aCrlE5kHx624ShSe5lpnKg6dALqWOMs_NAba5Fa5brGsCvhxSKIEkwMpZl4aydig0iKxFXe6WVCfus8uixJ-Provv9A82knfdl3B4ylp8l0q1wNWfwClPWVwsyPWsQzPRS-pORF6T1bOVTWIF_FOA7XrWNk5F7xyAHLzX_4kPnCJFGTm1FPdy29WeiLIF5hQ9Q25N35l4XnsLiaNNvKF2HFKO_wg"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full glass-card text-primary text-[10px] uppercase font-extrabold tracking-widest border border-outline-variant/30">Baking Tips</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-snug">Vegan Baking Without Compromise</h3>
+<p class="text-on-surface-variant font-light mb-6 line-clamp-3">Our guide to the best plant-based butter alternatives and flax eggs that actually work for cookie structures.</p>
+<a class="mt-auto flex items-center gap-2 text-primary font-bold text-sm group/link" href="#">
+                    Read More 
+                    <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1">east</span>
+</a>
+</article>
+<!-- Card 6 -->
+<article class="flex flex-col group cursor-pointer md:mt-12">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img alt="Article thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="festive kitchen scene with flour dust in the air, holiday lights, and several trays of star-shaped cookies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhavjjzALOPrKyttKIbkz62fUVwGQb-uhqfIiiAskgUpoQcm85dpU3-gSxQq0i8ciSc_KGQMmqbu1g1Ge5u_j597oDKXV8u3lygtN_gcHjGbe2ai-2UDgNoMa44k863o018Gl0YbNvj1-X3-7nSia_MSdm_nfXKr4Nwqd_DeYdUApgXxxC0H0g3vOpD_BdQhPIQ1GhXqXoo3CxejsgGGi-YmtY5f0DcF0Pi27LC_dFBDFslRpmS8XN15m1HkBfzkYjtl3SlSBTZQ"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full glass-card text-primary text-[10px] uppercase font-extrabold tracking-widest border border-outline-variant/30">Recipes</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-snug">Holiday Magic: Spiced Ginger Snap Secret</h3>
+<p class="text-on-surface-variant font-light mb-6 line-clamp-3">The triple-ginger method that gives these cookies their signature warmth and crunch for the winter season.</p>
+<a class="mt-auto flex items-center gap-2 text-primary font-bold text-sm group/link" href="#">
+                    Read More 
+                    <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1">east</span>
+</a>
+</article>
+</section>
+<!-- Newsletter Subscription (Bento-style Callout) -->
+<section class="mt-32 rounded-xl bg-surface-container-low p-12 md:p-20 relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-surface-container-highest rounded-full blur-3xl opacity-50"></div>
+<div class="absolute -left-20 -bottom-20 w-64 h-64 bg-surface-container-highest rounded-full blur-3xl opacity-50"></div>
+<div class="relative z-10 flex-1 text-center md:text-left">
+<h2 class="text-3xl md:text-5xl font-extrabold text-primary mb-6 leading-tight">Fresh stories delivered to your inbox.</h2>
+<p class="text-on-secondary-fixed-variant text-lg">Join 15,000+ cookie lovers for exclusive recipes and baking hacks we don't share anywhere else.</p>
+</div>
+<div class="relative z-10 flex-1 w-full">
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-1 px-8 py-5 rounded-full border-none bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-primary placeholder:opacity-50 editorial-shadow" placeholder="your@email.com" type="email"/>
+<button class="px-10 py-5 rounded-full bg-primary text-on-primary font-bold editorial-shadow hover:scale-105 transition-transform active:scale-95" type="submit">Subscribe</button>
+</form>
+<p class="text-xs text-on-surface-variant mt-4 text-center md:text-left opacity-60">We promise, no spam. Just deliciousness.</p>
+</div>
+</section>
+</main>
+<!-- Footer from Shared Components -->
+<footer class="rounded-t-[3rem] w-full mt-20 bg-[#fff1eb] dark:bg-[#3d1f0a] flex flex-col md:flex-row justify-between items-center px-12 py-16">
+<div class="mb-8 md:mb-0">
+<div class="text-xl font-bold text-[#6f4627] dark:text-[#ffdbc9]">Cookiefy</div>
+<p class="font-['Be_Vietnam_Pro'] text-sm text-[#8b5e3c] opacity-80 mt-2 max-w-xs">Crafting artisanal moments, one cookie at a time. From our digital kitchen to your home.</p>
+</div>
+<div class="flex flex-col items-center md:items-end gap-6">
+<div class="flex flex-wrap justify-center gap-8 font-['Be_Vietnam_Pro'] text-sm">
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Privacy Policy</a>
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Terms of Service</a>
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Shipping Info</a>
+<a class="text-[#8b5e3c] opacity-80 hover:text-[#ffd166] underline-offset-4 hover:underline transition-opacity" href="#">Returns</a>
+</div>
+<div class="font-['Be_Vietnam_Pro'] text-sm text-[#8b5e3c] opacity-80">
+                © 2024 Cookiefy Artisanal Bakery. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

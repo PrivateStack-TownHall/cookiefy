@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#2e1505",
+                    "secondary-container": "#efe0cd",
+                    "on-secondary-fixed-variant": "#4f4538",
+                    "surface-container-low": "#fff1eb",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#805533",
+                    "outline": "#83746b",
+                    "outline-variant": "#d5c3b8",
+                    "on-primary-fixed": "#301400",
+                    "primary-fixed-dim": "#f4bb92",
+                    "secondary-fixed-dim": "#d2c4b2",
+                    "secondary-fixed": "#efe0cd",
+                    "on-secondary-fixed": "#221a0f",
+                    "on-secondary-container": "#6d6354",
+                    "on-primary-fixed-variant": "#653d1e",
+                    "surface-bright": "#fff8f6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#feb4a6",
+                    "on-surface": "#2e1505",
+                    "primary-fixed": "#ffdcc5",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#ffd0b8",
+                    "on-tertiary-fixed-variant": "#6c382f",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#fff8f6",
+                    "background": "#fff8f6",
+                    "secondary": "#675d4e",
+                    "on-surface-variant": "#51443c",
+                    "tertiary": "#764137",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#360e08",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#ffe3d1",
+                    "primary": "#6f4627",
+                    "surface-variant": "#ffdbc9",
+                    "surface-container-high": "#ffe3d4",
+                    "primary-container": "#8b5e3c",
+                    "on-tertiary-container": "#ffe1db",
+                    "on-error": "#ffffff",
+                    "surface-container": "#ffeae0",
+                    "inverse-surface": "#472917",
+                    "inverse-on-surface": "#ffede5",
+                    "surface-container-highest": "#ffdbc9",
+                    "tertiary-fixed": "#ffdad3",
+                    "tertiary-container": "#93584d",
+                    "inverse-primary": "#f4bb92"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.grain-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDCM57WJGNLs7Dr2mIM1OKwUEYdTYH9quhJ04GLRmFJN9MEhom5qTYS5M9Kq5yDLrs7otOjqayug4X643MHb9hfKQR0dB1d2ySqmVqGUyeQXjUilQAY8oDPOX89QWhw9vkaDxe5RzbvfzK0Tojlo-_L3k5xir6k0Gs4pTCCA2q3x9N-DBTYd98kpc_dJcI5OagDBAzZ0NLYTvqZeQ7jzX9eWjyivdvmigxc3Q60P0hMBts_OEaZcQJoVEGxw3WTfqbkpzpMhy05Bw);
+    opacity: 0.03;
+    pointer-events: none
+    }
+.hero-gradient {
+    background: linear-gradient(135deg, #fff1eb 0%, #ffeae0 100%)
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="fixed inset-0 grain-overlay z-[60]"></div>
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-sm dark:shadow-none transition-colors duration-300">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<span class="text-2xl font-bold text-[#4A2C1A] dark:text-[#F5E6D3] font-['Plus_Jakarta_Sans'] tracking-tight">Cookiefy</span>
+<div class="hidden md:flex items-center space-gap-8 gap-8 font-['Plus_Jakarta_Sans'] tracking-tight">
+<a class="text-[#8B5E3C] font-bold border-b-2 border-[#8B5E3C] pb-1" href="#">Cookies</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Freshly Baked</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Blog</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">About Us</a>
+<a class="text-[#4A2C1A] dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:scale-105 transition-transform duration-200 text-[#8B5E3C]">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="md:hidden p-2 text-[#4A2C1A]">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+<!-- Hero / Header Section -->
+<header class="mb-16 relative">
+<div class="flex flex-col md:flex-row items-end justify-between gap-8">
+<div class="max-w-2xl">
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface tracking-tighter leading-none mb-6">
+                        Fresh from the <br/><span class="text-primary-container">Artisanal Oven.</span>
+</h1>
+<p class="text-lg text-on-surface-variant font-body max-w-md">
+                        Every batch is mixed by hand, chilled for 24 hours, and baked to gooey perfection. Discover your new favorite craving.
+                    </p>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-high p-2 rounded-full">
+<button class="px-6 py-2 rounded-full bg-primary-container text-on-primary-container font-headline font-bold text-sm shadow-sm transition-all hover:scale-105">Shop All</button>
+<button class="px-6 py-2 rounded-full text-on-surface-variant font-headline font-semibold text-sm transition-all hover:text-primary">Our Story</button>
+</div>
+</div>
+</header>
+<!-- Filters & Sorting -->
+<section class="mb-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2.5 rounded-full bg-primary text-white font-label font-semibold text-sm shadow-md transition-all">All Cookies</button>
+<button class="px-6 py-2.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label font-medium text-sm hover:bg-secondary-container transition-all">Chocolate</button>
+<button class="px-6 py-2.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label font-medium text-sm hover:bg-secondary-container transition-all">Nuts</button>
+<button class="px-6 py-2.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label font-medium text-sm hover:bg-secondary-container transition-all">Classic</button>
+<button class="px-6 py-2.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label font-medium text-sm hover:bg-secondary-container transition-all">Vegan</button>
+</div>
+<div class="flex items-center gap-4 w-full md:w-auto">
+<div class="relative flex-1 md:w-64">
+<select class="w-full appearance-none bg-surface-container-highest border-none rounded-xl px-4 py-2.5 pr-10 text-sm font-label font-semibold text-on-surface focus:ring-2 focus:ring-primary-fixed outline-none cursor-pointer">
+<option>Sort by: Popular</option>
+<option>Sort by: Newest</option>
+<option>Sort by: Price (Low to High)</option>
+<option>Sort by: Price (High to Low)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-sm">expand_more</span>
+</div>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-12">
+<!-- Product Card 1 -->
+<article class="group relative flex flex-col">
+<div class="aspect-square w-full rounded-xl bg-surface-container-low overflow-visible mb-6 relative">
+<span class="absolute top-4 left-4 z-10 bg-tertiary-container text-on-tertiary-container text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow-sm">Bestseller</span>
+<img class="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]" data-alt="Close-up of a thick sea salt dark chocolate chunk cookie with melting chocolate and coarse salt crystals on a warm stone background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP3WcS09OI22CjZAteO8iCVN_3tLOQcCKvuDnVDAsNTsjNaNGIIbWcPj7RTsN2levXd9J6Pj4J8iJwqyTlOOdPMR-kgVaxcNTK2SWNH-ry27tjUPN2e2q1LYukbJNh9BlgDcOz79O1-t6GCBixQ3NqcXmqyyPseo4axCu5vDD98AfxMUqwU2mpf1Vf4HT59Td3x2FuCKhYbF-4UG_XQWwgMKZhzo723Tt5bXVAm7xLjBN47ENySfeiRrm_jPwhp5x53aaeDsx5xg"/>
+</div>
+<div class="flex justify-between items-start px-1">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Sea Salt Chunk</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.9</span>
+<span class="text-xs text-on-surface-variant font-medium">(120 reviews)</span>
+</div>
+</div>
+<span class="font-headline font-extrabold text-lg text-primary">$4.50</span>
+</div>
+<button class="w-full mt-auto py-4 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-all group-hover:shadow-lg group-hover:-translate-y-1">
+<span class="material-symbols-outlined text-sm">add</span>
+                    Quick Add
+                </button>
+</article>
+<!-- Product Card 2 -->
+<article class="group relative flex flex-col">
+<div class="aspect-square w-full rounded-xl bg-surface-container-low overflow-visible mb-6 relative">
+<span class="absolute top-4 left-4 z-10 bg-accent bg-[#FBC02D] text-[#453A00] text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow-sm">New</span>
+<img class="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]" data-alt="Artisanal macadamia nut cookie with white chocolate chips and golden brown edges on a linen fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaDJ8HbL-XQFDD4MdoJYzwDtz_05aIm67CU2U5LYeWORad3Q3fUpfhIQsl_hGp8NdCMe3jFQuPg6366HiqO19ji3xjAvsHv_EFxwAQ4DtpT_1rmekeoY2VSYMwcOJzAKa6dYL1cHSXKPKGmfcQUEKJ7SLSSWcDfVpEm5ZlzZ_1jv6QVErmArgux2sGlNePM8Pu0xX1rtFNfnfwFgMlEFHBD15JrZzpb5cr8zBtWA4l4A9ogva0NOuGl54HL8UrXQmCOcQMv8MaeQ"/>
+</div>
+<div class="flex justify-between items-start px-1">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Macadamia Gold</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.7</span>
+<span class="text-xs text-on-surface-variant font-medium">(84 reviews)</span>
+</div>
+</div>
+<span class="font-headline font-extrabold text-lg text-primary">$5.00</span>
+</div>
+<button class="w-full mt-auto py-4 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-all group-hover:shadow-lg group-hover:-translate-y-1">
+<span class="material-symbols-outlined text-sm">add</span>
+                    Quick Add
+                </button>
+</article>
+<!-- Product Card 3 -->
+<article class="group relative flex flex-col">
+<div class="aspect-square w-full rounded-xl bg-surface-container-low overflow-visible mb-6 relative">
+<img class="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]" data-alt="A thick, soft-baked oatmeal raisin cookie with visible cinnamon swirls and plump raisins in soft natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYOrOJ1YlDmheNRNPDNEjqFgdsY2jQqZG7kWB4fh3mVn8y6E4hlzc8_JrGslAaShb-0KQ9w2kfxwNPj4PghJBD0NeoHLiw2VqzpOgY_JKCh4-ORmawpNLkx892PeIm-X_j8aV9fSpwcUWv5S3-K8yStmC1nHP7RBHIQhMt5eSQWPj7CLJ1UrvJaIHCsKLIAtN11aejUAYj1lnuPPpyjKJIZwhvYj7KAq1u7M_Zj6iRVk30XPxRHevSmNwlIggUOU6uijTE5bUP3w"/>
+</div>
+<div class="flex justify-between items-start px-1">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Oatmeal Artisan</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.8</span>
+<span class="text-xs text-on-surface-variant font-medium">(210 reviews)</span>
+</div>
+</div>
+<span class="font-headline font-extrabold text-lg text-primary">$4.25</span>
+</div>
+<button class="w-full mt-auto py-4 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-all group-hover:shadow-lg group-hover:-translate-y-1">
+<span class="material-symbols-outlined text-sm">add</span>
+                    Quick Add
+                </button>
+</article>
+<!-- Product Card 4 -->
+<article class="group relative flex flex-col">
+<div class="aspect-square w-full rounded-xl bg-surface-container-low overflow-visible mb-6 relative">
+<span class="absolute top-4 left-4 z-10 bg-primary-container text-on-primary-container text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow-sm">Vegan</span>
+<img class="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]" data-alt="Dark cocoa double chocolate cookie, dairy-free and rich, with chocolate drizzles on a dark rustic wooden board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPb0NII96vEJ1HWcZETeTsu2_MhvHQP7hw340g0xCqznM5-dt_YgrOsBYX6AwXc1zvwSnS1eKVVTa4OOvR03uuysyUiF-3jN89kDNolutaAXUqtgjC4NoVcQgdtT-BEQzpSAbDSdVHjyAHpRv3v5s5xKc1pjdJRqTL9Z1aHHZavX7nklu7-6z4sHdWjdj1AfijODcE8OFlZb7a27rwa_0mIbOwZE1thEdRrhe0htksd51ZyexYlS0vvrCvjd1NS9lU0qZug1ZxDw"/>
+</div>
+<div class="flex justify-between items-start px-1">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Midnight Cocoa</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.6</span>
+<span class="text-xs text-on-surface-variant font-medium">(56 reviews)</span>
+</div>
+</div>
+<span class="font-headline font-extrabold text-lg text-primary">$4.75</span>
+</div>
+<button class="w-full mt-auto py-4 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-all group-hover:shadow-lg group-hover:-translate-y-1">
+<span class="material-symbols-outlined text-sm">add</span>
+                    Quick Add
+                </button>
+</article>
+<!-- Product Card 5 (Repeated for Grid demonstration) -->
+<article class="group relative flex flex-col">
+<div class="aspect-square w-full rounded-xl bg-surface-container-low overflow-visible mb-6 relative">
+<img class="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]" data-alt="Classic peanut butter cookie with traditional fork cross-hatch marks and crushed peanuts on top, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBpkvgArbM66jq74vTYxYM9yzTCKwRmL4HPK4hVdaQLzumuVWeC2QYwAzkqQzCxVITs-JdQv9YlrKDVxQU7NooQBDkTP2ZbjNC3gEfR2kxuy4LF0BH3vLu2WJjENc74evx03205c2Y7t1fn0WItMvNIcEaXpgwgDsbiwGkpyjV1mXjtjF_ziQ8ctiMXpYJQUVeimvPvU3y2kQuoZKDAYSc-mabVjALlyux2o739_Me14nM_izvOebpIXouUkyY5fF6P8SzZoT8Xw"/>
+</div>
+<div class="flex justify-between items-start px-1">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Peanut Velvet</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.9</span>
+<span class="text-xs text-on-surface-variant font-medium">(167 reviews)</span>
+</div>
+</div>
+<span class="font-headline font-extrabold text-lg text-primary">$4.50</span>
+</div>
+<button class="w-full mt-auto py-4 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-all group-hover:shadow-lg group-hover:-translate-y-1">
+<span class="material-symbols-outlined text-sm">add</span>
+                    Quick Add
+                </button>
+</article>
+<!-- Product Card 6 -->
+<article class="group relative flex flex-col">
+<div class="aspect-square w-full rounded-xl bg-surface-container-low overflow-visible mb-6 relative">
+<img class="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]" data-alt="Birthday cake cookie with colorful sprinkles and white chocolate drizzle, fun and vibrant aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChGxXBJZ2QYd0iFRRyLtYKg2XfDchKi6gTVbcuEe7Y6xTuF4-DXPaYUvOkUz-_DnXC8vM3o2rlov-ibl3OLr-FbVcjQiUVAky3M1nzokBPgd_nrsb4hNQy_9R7Z_OfNU3TtvJHUHJ49YvF9-2t6G9CztfKMTU68xSsPghmY-8nw2KeX0f3l-RwqlFG_8oXtyMYrqOuIKu3Lr7rwGcIzMKR6zB4KZVFc8NFP98FTGzXeZe_yhX_XiX0-7VXAbzdl1J9HQwj3r6zIQ"/>
+</div>
+<div class="flex justify-between items-start px-1">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Celebration Sprinkles</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">5.0</span>
+<span class="text-xs text-on-surface-variant font-medium">(42 reviews)</span>
+</div>
+</div>
+<span class="font-headline font-extrabold text-lg text-primary">$4.50</span>
+</div>
+<button class="w-full mt-auto py-4 rounded-full bg-secondary-fixed text-on-secondary-fixed font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-all group-hover:shadow-lg group-hover:-translate-y-1">
+<span class="material-symbols-outlined text-sm">add</span>
+                    Quick Add
+                </button>
+</article>
+</section>
+<!-- Newsletter / CTA Asymmetric Section -->
+<section class="mt-32 relative overflow-hidden bg-surface-container p-12 md:p-24 rounded-xl flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="relative z-10 max-w-lg">
+<span class="text-primary font-headline font-extrabold tracking-widest text-xs uppercase mb-4 block">The Inner Circle</span>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface leading-tight mb-6">Join the Batch. <br/>Get 15% Off Your First Box.</h2>
+<div class="flex flex-col sm:flex-row gap-4">
+<input class="flex-1 bg-white border-none rounded-full px-6 py-4 focus:ring-2 focus:ring-primary-container outline-none font-body" placeholder="Your oven-ready email" type="email"/>
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-full font-headline font-bold transition-all hover:scale-105 hover:shadow-xl">Subscribe</button>
+</div>
+</div>
+<div class="relative w-full md:w-1/2 flex justify-center md:justify-end">
+<div class="relative w-64 h-64 md:w-80 md:h-80 bg-primary-fixed rounded-full overflow-hidden border-8 border-surface-container-high shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="An open box of diverse artisanal cookies being presented by hand in a cozy kitchen setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8tCrYrTvXd4MLu4TWN1ns9f1WKrDU_JvtcYEGSyMBzf_p79esYWGmtmD8IQalfrEs0tH12afUXtVgLN4nkCdCWf2NG8WSITPjCd4RY0mnpEPkgy9VL5L-BHqV_czGVBwCHeFefTtoniWfojfSHGiICbMuM6y-Ev3WFRS7uXWamrQg5MyI8Q2AHd-MJsKFpyDTWpeHGG24XF9Pb5tBXqeV9mq4Vqwi0JiAk2Iw74EbOnf2TCZSmkj_UxvEgiogNun3LafBKtMVaw"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-4 -left-4 w-24 h-24 bg-tertiary-fixed rounded-full blur-2xl opacity-50"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-stone-100 dark:bg-stone-950 font-['Plus_Jakarta_Sans'] text-sm">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<span class="text-xl font-black text-[#4A2C1A] dark:text-[#F5E6D3] mb-4 block">Cookiefy</span>
+<p class="text-stone-500 dark:text-stone-400 max-w-xs">Handcrafted small-batch cookies delivered straight from our heart to your doorstep.</p>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8">
+<div class="flex gap-6">
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#8B5E3C] transition-colors" href="#">Shipping Info</a>
+</div>
+<div class="text-stone-500 dark:text-stone-400 md:ml-12">
+                    © 2024 Cookiefy. The Artisanal Batch.
+                </div>
+</div>
+</div>
+</footer>
+</body></html>
